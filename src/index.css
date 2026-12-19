@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #1e40af;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Hero atmospheric cobalt glow matching reference aesthetic */
+.hero-backdrop {
+  background:
+    radial-gradient(620px circle at 84% 26%, rgba(59, 130, 246, 0.14), transparent 62%),
+    radial-gradient(480px circle at 12% 18%, rgba(219, 234, 254, 0.45), transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+/* Native modal dialog top-layer animations */
+dialog.studio-dialog {
+  opacity: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: min(92vw, 48rem);
+  max-height: 90dvh;
+  margin: auto;
+  overflow: visible;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.26s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.studio-dialog {
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+dialog.studio-dialog[open] {
+  opacity: 1;
+}
+
+@starting-style {
+  dialog.studio-dialog[open] {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.studio-dialog[open] {
+    transform: translateY(0) scale(1);
+  }
+
+  @starting-style {
+    dialog.studio-dialog[open] {
+      transform: translateY(10px) scale(0.97);
+    }
+  }
+}
+
+dialog.studio-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0);
+  backdrop-filter: blur(0px);
+  transition-property: background-color, backdrop-filter, display, overlay;
+  transition-duration: 0.26s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.studio-dialog[open]::backdrop {
+  background-color: rgba(15, 23, 42, 0.56);
+  backdrop-filter: blur(4px);
+}
+
+@starting-style {
+  dialog.studio-dialog[open]::backdrop {
+    background-color: rgba(15, 23, 42, 0);
+    backdrop-filter: blur(0px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.studio-dialog,
+  dialog.studio-dialog::backdrop {
+    transition-duration: 0.08s;
+  }
+}
+
+/* Cookie banner gentle slide-up */
+@keyframes cookie-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cookie-banner-enter {
+  animation: cookie-rise 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cookie-banner-enter {
+    animation: none;
+  }
+}
+
+/* Affiliate tooltip smooth reveal */
+.affiliate-tooltip {
+  transform-origin: top center;
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+}
+
+/* Subtle dot pattern for CTA banner */
+.studio-dot-grid {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.28) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Keep focus rings crisp and accessible */
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
