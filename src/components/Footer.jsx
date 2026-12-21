@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Clock, Cookie, Mail, MapPin, Phone } from 'lucide-react';
+import { Clock, Cookie, Mail, MapPin, Phone, User } from 'lucide-react';
 import { GRAPHIC_SERVICES, STUDIO_INFO } from '../data/siteData';
 import { FormaLogo } from './StudioArtwork';
 
@@ -79,6 +79,10 @@ export default function Footer({ onOpenCookieSettings }) {
               Direct Contact
             </h3>
             <ul className="mt-4 space-y-3 text-sm text-slate-400">
+              <li className="flex items-start gap-2.5">
+                <User className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" />
+                <span className="font-medium text-slate-200">{STUDIO_INFO.owner}</span>
+              </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" />
                 <a

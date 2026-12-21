@@ -3,11 +3,12 @@ export const AFFILIATE_TOOLTIP_TEXT =
 
 export const STUDIO_INFO = {
   name: 'FormaStudio',
+  owner: 'Rani Kumari',
   tagline: 'GRAPHIC DESIGN STUDIO',
   email: 'hello@formastudio.design',
   phone: '+91 98765 43210',
   phoneHref: '+919876543210',
-  location: 'Jaipur & Mumbai, India · Serving Worldwide',
+  location: 'manchitwa, Masti Chak, Saran, Masti Chak, Bihar, 841219',
   hours: 'Mon – Fri · 10:00 AM – 7:00 PM IST',
   copyrightYear: 2026,
 };
@@ -466,7 +467,7 @@ export const BLOG_POSTS = [
     category: 'Print Production',
     readTime: '6 min read',
     date: 'Dec 10, 2026',
-    author: 'FormaStudio Print Desk',
+    author: 'Rani Kumari',
     title: 'CMYK vs. Pantone: Preparing Packaging Files for Zero Print Surprises',
     excerpt:
       'Learn how spot inks, bleed margins, paper coatings, and pre-press checks protect the final look of your printed boxes, labels, and brochures.',
@@ -512,7 +513,7 @@ export const BLOG_POSTS = [
     category: 'Brand Identity',
     readTime: '5 min read',
     date: 'Dec 03, 2026',
-    author: 'FormaStudio Brand Team',
+    author: 'Rani Kumari',
     title: 'Why Minimalist Logo Marks Outlast Passing Design Trends',
     excerpt:
       'From tiny circular social avatars to blind-embossed box lids, geometric clarity ensures your mark stays sharp and unmistakable at every scale.',
@@ -551,7 +552,7 @@ export const BLOG_POSTS = [
     category: 'Social Design',
     readTime: '5 min read',
     date: 'Nov 24, 2026',
-    author: 'FormaStudio Campaign Lab',
+    author: 'Rani Kumari',
     title: 'Building Cohesive Social Media Graphic Systems That Stand Out',
     excerpt:
       'Consistency in spacing, type hierarchy, and color contrast turns casual scrollers into loyal followers who recognize your brand instantly.',
@@ -589,7 +590,7 @@ export const BLOG_POSTS = [
     category: 'Typography',
     readTime: '6 min read',
     date: 'Nov 16, 2026',
-    author: 'FormaStudio Editorial Desk',
+    author: 'Rani Kumari',
     title: 'Mastering Swiss Grid Typography for Brochures, Menus & Lookbooks',
     excerpt:
       'How invisible columns, baseline rhythm, and disciplined whitespace turn dense business information into effortless, high-end print layouts.',
@@ -627,7 +628,7 @@ export const BLOG_POSTS = [
     category: 'Packaging',
     readTime: '5 min read',
     date: 'Nov 08, 2026',
-    author: 'FormaStudio Packaging Desk',
+    author: 'Rani Kumari',
     title: 'Packaging Dielines & Luxury Finishes Explained for Growing Brands',
     excerpt:
       'A plain-English guide to cut lines, fold creases, embossing, matte lamination, and metallic foil stamping before sending boxes to print.',
@@ -665,7 +666,7 @@ export const BLOG_POSTS = [
     category: 'Print Posters',
     readTime: '4 min read',
     date: 'Oct 29, 2026',
-    author: 'FormaStudio Studio Team',
+    author: 'Rani Kumari',
     title: 'How to Design High-Impact Posters & Flyers People Stop to Read',
     excerpt:
       'Balance bold geometry, focal contrast, and three-tier reading distance so event posters communicate effortlessly across any venue.',

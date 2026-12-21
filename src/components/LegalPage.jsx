@@ -73,7 +73,7 @@ export default function LegalPage({
               {page.title}
             </h1>
             <p className="mt-2 text-sm font-medium text-slate-500">
-              Last updated: {page.lastUpdated} · {STUDIO_INFO.name}
+              Last updated: {page.lastUpdated} · {STUDIO_INFO.owner} · {STUDIO_INFO.name}
             </p>
             <p className="mt-5 max-w-3xl text-[15.5px] leading-relaxed text-slate-600">
               {page.intro}

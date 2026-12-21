@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Clock, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, Clock, Mail, MapPin, Phone, User } from 'lucide-react';
 import { STUDIO_INFO } from '../data/siteData';
 
 export default function DirectContactStrip({ showCta = true, compact = false }) {
@@ -20,7 +20,7 @@ export default function DirectContactStrip({ showCta = true, compact = false }) 
                 Talk directly with our design studio
               </h2>
               <p className="mt-1 text-sm text-slate-600">
-                Reach us by email or phone for logos, packaging, print layouts, or social media graphics.
+                Contact <span className="font-semibold text-slate-900">{STUDIO_INFO.owner}</span> by email or phone for logos, packaging, print layouts, or social media graphics.
               </p>
             </div>
 
@@ -35,7 +35,18 @@ export default function DirectContactStrip({ showCta = true, compact = false }) 
             )}
           </div>
 
-          <div className="mt-6 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="flex items-start gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-blue-600 shadow-xs ring-1 ring-slate-200/80">
+                <User className="h-4 w-4" />
+              </div>
+              <div className="min-w-0">
+                <p className="text-[11.5px] font-semibold text-slate-500">Name</p>
+                <p className="mt-0.5 text-[13.5px] font-semibold text-slate-900">
+                  {STUDIO_INFO.owner}
+                </p>
+              </div>
+            </div>
             <a
               href={`mailto:${STUDIO_INFO.email}`}
               className="group flex items-start gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4 transition-colors hover:border-blue-200 hover:bg-blue-50/40"

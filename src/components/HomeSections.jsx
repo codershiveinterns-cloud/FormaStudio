@@ -18,6 +18,7 @@ import {
   Phone,
   ShieldCheck,
   Sparkles,
+  User,
 } from 'lucide-react';
 import {
   BLOG_POSTS,
@@ -832,6 +833,11 @@ export function ContactSection({ preselectedService }) {
             <div className="mt-8 space-y-4">
               {[
                 {
+                  icon: User,
+                  label: 'Name',
+                  value: STUDIO_INFO.owner,
+                },
+                {
                   icon: Mail,
                   label: 'Email',
                   value: STUDIO_INFO.email,
@@ -936,7 +942,7 @@ export function ContactSection({ preselectedService }) {
                         onChange={(e) =>
                           setFormState({ ...formState, name: e.target.value })
                         }
-                        placeholder="e.g. Aarav Sharma"
+                        placeholder="e.g. Rani Kumari"
                         className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-[14.5px] text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 focus:outline-none"
                       />
                     </div>
